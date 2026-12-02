@@ -1,4 +1,4 @@
-IMAGE_NAME ?= sequoia
+IMAGE_NAME ?= sequoia-client
 
 .PHONY: build run clean delete-images
 
